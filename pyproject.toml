@@ -1,0 +1,22 @@
+[project]
+name = "jsonaudit"
+version = "0.1.0"
+description = "JSON file quality auditor. Schema-free structural and data quality analysis."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Kris Kimmerle" }]
+keywords = ["json", "data-quality", "linter", "audit"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+jsonaudit = "jsonaudit:main"
+
+[project.urls]
+Repository = "https://github.com/kriskimmerle/jsonaudit"
